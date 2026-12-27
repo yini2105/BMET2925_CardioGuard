@@ -1,0 +1,37 @@
+risk_factor_category,risk_factor,cvd_status,sex,percent,ci_95
+Behavioural risk factors,Current smoker ,With CVD,Men,23.1,13.5–32.8
+Behavioural risk factors,Current smoker ,With CVD,Women,22.2,15.1–29.3
+Behavioural risk factors,Current smoker ,With CVD,Persons,22.9,16.8–28.9
+Behavioural risk factors,Current smoker ,Without CVD,Men,18.6,17.9–19.4
+Behavioural risk factors,Current smoker ,Without CVD,Women,12.8,12.2–13.4
+Behavioural risk factors,Current smoker ,Without CVD,Persons,15.7,15.2–16.2
+Behavioural risk factors,Insufficent physical activity,With CVD,Men,95.5,94.2–96.8
+Behavioural risk factors,Insufficent physical activity,With CVD,Women,87.6,82.8–92.3
+Behavioural risk factors,Insufficent physical activity,With CVD,Persons,90.2,86.9–93.6
+Behavioural risk factors,Insufficent physical activity,Without CVD,Men,84.0,83.2–84.8
+Behavioural risk factors,Insufficent physical activity,Without CVD,Women,85.0,84.3–85.8
+Behavioural risk factors,Insufficent physical activity,Without CVD,Persons,84.5,84.0–85.1
+Behavioural risk factors,Inadequate fruit and vegetable consumption,With CVD,Men,98.8,98.4–99.2
+Behavioural risk factors,Inadequate fruit and vegetable consumption,With CVD,Women,93.3,90.3–96.2
+Behavioural risk factors,Inadequate fruit and vegetable consumption,With CVD,Persons,95.7,93.8–97.6
+Behavioural risk factors,Inadequate fruit and vegetable consumption,Without CVD,Men,97.0,96.6–97.4
+Behavioural risk factors,Inadequate fruit and vegetable consumption,Without CVD,Women,92.6,92.0–93.2
+Behavioural risk factors,Inadequate fruit and vegetable consumption,Without CVD,Persons,94.8,94.5–95.1
+Biomedical risk factors,Overweight or obese,With CVD,Men,76.5,65.9–87.1
+Biomedical risk factors,Overweight or obese,With CVD,Women,63.6,55.3–71.9
+Biomedical risk factors,Overweight or obese,With CVD,Persons,68.6,61.8–75.4
+Biomedical risk factors,Overweight or obese,Without CVD,Men,71.9,70.9–72.9
+Biomedical risk factors,Overweight or obese,Without CVD,Women,56.6,55.6–57.6
+Biomedical risk factors,Overweight or obese,Without CVD,Persons,64.1,63.4–64.7
+Biomedical risk factors,High blood pressure,With CVD,Men,60.4,46.9–73.8
+Biomedical risk factors,High blood pressure,With CVD,Women,48.3,42.1–54.5
+Biomedical risk factors,High blood pressure,With CVD,Persons,52.7,46.1–59.4
+Biomedical risk factors,High blood pressure,Without CVD,Men,32.8,32.0–33.6
+Biomedical risk factors,High blood pressure,Without CVD,Women,28.4,27.6–29.1
+Biomedical risk factors,High blood pressure,Without CVD,Persons,30.6,30.0–31.2
+Biomedical risk factors,Self-reported diabetes,With CVD,Men,17.0,11.8–22.2
+Biomedical risk factors,Self-reported diabetes,With CVD,Women,15.3,10.8–19.7
+Biomedical risk factors,Self-reported diabetes,With CVD,Persons,16.3,12.6–19.9
+Biomedical risk factors,Self-reported diabetes,Without CVD,Men,5.8,5.3–6.2
+Biomedical risk factors,Self-reported diabetes,Without CVD,Women,4.6,4.2–5.0
+Biomedical risk factors,Self-reported diabetes,Without CVD,Persons,5.2,4.8–5.5
